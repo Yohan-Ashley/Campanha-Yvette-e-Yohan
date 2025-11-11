@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yvette & Yohan - Campanha Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Yvette & Yohan</h1>
+        <p class="slogan">"Unidos por uma escola melhor!"</p>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre os Candidatos</h2>
+        <div class="candidatos">
+            <div class="candidato">
+                <img src="https://via.placeholder.com/150" alt="Yvette">
+                <h3>Yvette</h3>
+                <p>Apaixonada por arte e cultura escolar, quer tornar a escola mais divertida e acolhedora.</p>
+            </div>
+            <div class="candidato">
+                <img src="https://via.placeholder.com/150" alt="Yohan">
+                <h3>Yohan</h3>
+                <p>Organizado e engajado, busca trazer novas ideias e projetos que envolvam todos os alunos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="propostas">
+        <h2>Propostas da Campanha</h2>
+        <ul>
+            <li>Mais eventos e atividades culturais.</li>
+            <li>Melhor comunicação entre alunos e professores.</li>
+            <li>Reformas e melhorias nos espaços comuns.</li>
+            <li>Escutar os alunos: mural de ideias e sugestões.</li>
+        </ul>
+    </section>
+
+    <section id="interaja">
+        <h2>Interaja com a Campanha!</h2>
+        <p>Qual proposta você quer ver primeiro?</p>
+        <button onclick="votar('Eventos culturais')">Eventos culturais</button>
+        <button onclick="votar('Comunicação')">Comunicação</button>
+        <button onclick="votar('Reformas')">Reformas</button>
+        <p id="resultado"></p>
+    </section>
+
+    <footer>
+        <p>Siga-nos nas redes da escola e visite nossa barraca!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
